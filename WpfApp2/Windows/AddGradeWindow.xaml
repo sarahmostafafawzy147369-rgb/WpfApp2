@@ -1,0 +1,20 @@
+﻿<Window x:Class="WpfApp2.Windows.AddGradeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add Grade" Height="350" Width="400">
+    <Grid Background="LavenderBlush" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <ComboBox x:Name="cmbStudent" Grid.Row="0" Margin="5" Height="35" SelectionChanged="cmbStudent_SelectionChanged" />
+        <ComboBox x:Name="cmbSubject" Grid.Row="1" Margin="5" Height="35" />
+        <TextBox x:Name="txtScore" Grid.Row="2" Margin="5" Height="35" />
+        <Button Grid.Row="3" Content="Save Grade" Height="40" Width="150"
+                HorizontalAlignment="Center" Margin="10"
+                Click="Save_Click"/>
+    </Grid>
+</Window>
